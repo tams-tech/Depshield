@@ -1,0 +1,6 @@
+requests>=2.31
+packaging>=23.2
+networkx>=3.1
+pandas>=2.0
+streamlit>=1.50
+pytest>=8.0
