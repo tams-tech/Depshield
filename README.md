@@ -193,4 +193,4 @@ python -m pytest -q
 | 5 — Dashboard | `dashboard.py` + `cli.py` |
 | 6 — Testing and documentation | `tests/`, `docs/MODULES.md`, `docs/RESUME_AND_INTERVIEW.md`, this README |
 
-See [docs/MODULES.md](docs/MODULES.md) for the module-by-module guide and [docs/RESUME_AND_INTERVIEW.md](docs/RESUME_AND_INTERVIEW.md) for resume bullets and interview Q&A.
+
